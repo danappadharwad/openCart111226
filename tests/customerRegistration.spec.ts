@@ -1,6 +1,6 @@
 import { test } from '../fixtures/PageFixtures';
 
-test('Customer Registration', async ({ homePage, registerPage }) => {
+test('Customer Registration @dan', async ({ homePage, registerPage }) => {
     await test.step('1) open registration page', async () => {
         await homePage.customerRegistration();
     });
